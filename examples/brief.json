@@ -1,0 +1,8 @@
+{
+  "product": "reusable insulated coffee cup",
+  "audience": "commuters who want coffee to stay warm",
+  "selling_points": ["double-wall insulation", "leak-resistant lid"],
+  "visual_style": "bright studio product photography",
+  "constraints": ["show one cup", "no unsupported health claims"],
+  "baseline_prompt": "A clean product advertisement featuring a reusable coffee cup."
+}

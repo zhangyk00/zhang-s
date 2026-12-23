@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aigc-ad-agent"
+version = "0.7.0"
+description = "Local-first advertising prompt optimization agent"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+clip = ["torch>=2.1", "transformers>=4.38", "Pillow>=10"]
+
+[project.scripts]
+aigc-ad = "aigc_ad_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
